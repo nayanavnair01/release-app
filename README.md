@@ -1,16 +1,94 @@
-# React + Vite
+# 📦 Production Release Plan
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A web application for planning and managing software production releases.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📖 Project Description
 
-## React Compiler
+The Production Release Plan application helps software teams organize and track application releases. Users can create releases, manage version numbers, and monitor release status in a simple interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Create a new release
+- Enter release name
+- Enter version number
+- View release list
+- Track release status
+- Simple and user-friendly interface
+
+---
+
+## 🛠 Technologies Used
+
+- React
+- Vite
+- JavaScript
+- HTML
+- CSS
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/nayanavnair01/release-app.git
+```
+
+2. Open the project.
+
+```bash
+cd release-app
+```
+
+3. Install dependencies.
+
+```bash
+npm install
+```
+
+4. Start the development server.
+
+```bash
+npm run dev
+```
+
+5. Open your browser.
+
+```
+http://localhost:5173/
+```
+
+---
+
+## 📅 Version
+
+**v1.0.0**
+
+---
+
+## 📅 Release Date
+
+**July 2026**
+
+---
+
+## 🔮 Future Improvements
+
+- User authentication
+- Release approval workflow
+- Deployment checklist
+- Notifications
+- Database integration
+
+---
+
+## 👩‍💻 Author
+
+**Nayana V Nair**
+
+GitHub: https://github.com/nayanavnair01
